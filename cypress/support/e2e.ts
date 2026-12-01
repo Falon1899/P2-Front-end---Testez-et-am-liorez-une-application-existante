@@ -13,5 +13,8 @@
 // https://on.cypress.io/configuration
 // ***********************************************************
 
-// Import commands.js using ES2015 syntax:
-import './commands'
+// Import des commandes personnalisées Cypress.
+import './commands';
+
+// Activation de la collecte de couverture des tests E2E.
+import '@cypress/code-coverage/support';

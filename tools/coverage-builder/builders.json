@@ -1,0 +1,9 @@
+{
+  "builders": {
+    "coverage": {
+      "implementation": "./index.cjs",
+      "schema": "./schema.json",
+      "description": "Compilation Angular instrumentée pour Cypress"
+    }
+  }
+}

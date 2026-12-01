@@ -52,9 +52,19 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "coverage": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true,
+              "outputHashing": "none",
+              "outputPath": "dist/e2e-coverage"
             }
           },
           "defaultConfiguration": "production"
+        },
+        "coverage": {
+          "builder": "angular-coverage-builder:coverage"
         },
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
